@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laro Aari Style Threads</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+<h1>Laro Aari Style Threads</h1>
+<p class="subtitle">Premium Aari Embroidery Workshop Registration</p>
+
+<form id="registrationForm">
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="phone" placeholder="Phone Number (10 digits)">
+<input type="date" id="dob">
+
+<select id="gender">
+<option value="">Select Gender</option>
+<option>Female</option>
+<option>Male</option>
+<option>Other</option>
+</select>
+
+<input type="text" id="college" placeholder="College / Company">
+
+<select id="event">
+<option value="">Select Event</option>
+<option>Basic Aari Embroidery</option>
+<option>Bridal Aari Masterclass</option>
+<option>Designer Thread Jewelry</option>
+</select>
+
+<select id="mode">
+<option value="">Mode of Participation</option>
+<option>Online</option>
+<option>Offline</option>
+</select>
+
+<label class="checkbox">
+<input type="checkbox" id="confirm">
+I confirm that the above details are correct.
+</label>
+
+<button type="submit">Register Now</button>
+
+</form>
+
+<h2>Registered Participants</h2>
+<h3>Total Participants: <span id="participantCount">0</span></h3>
+
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Event</th>
+<th>Mode</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+<tbody id="tableBody"></tbody>
+</table>
+
+</div>
+</div>
+
+<div class="success" id="successMessage">
+Registration Successful!
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
